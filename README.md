@@ -79,6 +79,3 @@ Two Poisson regressors (home goals, away goals) predict expected goals (λ) for 
 
 `Python` · `pandas` · `numpy` · `scikit-learn` · `XGBoost` · `TensorFlow/Keras` · `Jupyter Notebook`
 
-## Author
-
-Tiffany Cheruto Chepkwony — [GitHub](https://github.com/4068-Tiffany) · [LinkedIn](https://linkedin.com/in/tiffany-cheruto-chepkwony-9a408b345)
